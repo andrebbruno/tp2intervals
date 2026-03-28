@@ -1,7 +1,8 @@
 name: Build Fix JAR
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [ fix/add-percentOfMaxHr-support ]
 
 jobs:
   build-jar:
