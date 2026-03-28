@@ -19,5 +19,6 @@ data class WorkoutStructure(
         FTP_PERCENTAGE,
         LTHR_PERCENTAGE,
         PACE_PERCENTAGE,
+        MAX_HR_PERCENTAGE,
     }
 }

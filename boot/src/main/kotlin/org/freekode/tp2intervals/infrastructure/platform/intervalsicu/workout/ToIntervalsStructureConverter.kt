@@ -11,6 +11,7 @@ class ToIntervalsStructureConverter(
         WorkoutStructure.TargetUnit.FTP_PERCENTAGE to "%",
         WorkoutStructure.TargetUnit.LTHR_PERCENTAGE to "% LTHR",
         WorkoutStructure.TargetUnit.PACE_PERCENTAGE to "% Pace",
+        WorkoutStructure.TargetUnit.MAX_HR_PERCENTAGE to "% HRmax",
     )
 
     fun toIntervalsStructureStr(): String {
